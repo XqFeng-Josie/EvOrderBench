@@ -9,6 +9,7 @@ Xiaoqin Feng<sup>1*</sup>, Yuqi Li<sup>2*</sup>, Xinyuan Li<sup>1</sup>, Neil Ro
 <sup>1</sup>University of Southern California &nbsp; <sup>2</sup>City University of New York &nbsp; <sup>3</sup>Wyze Inc. &nbsp; <sup>4</sup>University of Technology Sydney<br>
 <sub>* Equal contribution &nbsp; † Corresponding author</sub>
 
+[![arXiv](https://img.shields.io/badge/arXiv-2611.33492-b31b1b?style=flat-square)](https://arxiv.org/abs/2611.33492)
 [![Project Page](https://img.shields.io/badge/Project-Page-1f6feb?style=flat-square)](https://xqfeng-josie.github.io/EvOrderBench/)
 [![Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-EvOrderBench-ffcc4d?style=flat-square)](https://huggingface.co/datasets/xiaoqinfeng/EvOrderBench)
 [![Code License](https://img.shields.io/badge/Code-MIT-2ea44f?style=flat-square)](LICENSE)
@@ -137,6 +138,10 @@ EvOrderBench when you use the frames.
 @misc{feng2026evorderbench,
   title  = {EvOrderBench: When Do Sampled Frames Establish Event Order?},
   author = {Xiaoqin Feng and Yuqi Li and Xinyuan Li and Neil Rodrigues and Xianglong Wang and Kuiye Ding and Yingli Tian},
-  year   = {2026}
+  year   = {2026},
+  eprint = {2611.33492},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url    = {https://arxiv.org/abs/2611.33492}
 }
 ```
